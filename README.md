@@ -48,3 +48,6 @@ python -m isort src
 ## 开源准备
 - 已提供 `.gitignore`，默认忽略 `outputs/`、缓存与虚拟环境等。
 - 建议在发布前移除或替换任何敏感文件，仅保留 `.env`（不提交到版本库）。
+
+## 许可证
+本项目采用 MIT License，详见根目录 `LICENSE` 文件。
